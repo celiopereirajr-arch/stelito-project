@@ -1,0 +1,11 @@
+id;tipo;local;km;estado;alarmes_30d;data_implantacao;vida_util;data_reposicao;data_ultima_manutencao;intervalo;criticidade
+CFTV-01;CFTV;Trecho Norte;12;operando;1;2024-11-30;5;2029-11-30;2026-10-01;180;media
+CFTV-02;CFTV;Trecho Norte;27;falha;8;2022-05-31;5;2027-05-31;2026-01-04;180;alta
+PMV-01;PMV;Trecho Norte;15;operando;0;2025-05-31;5;2030-05-31;2026-10-21;90;alta
+PMV-02;PMV;Trecho Sul;8;degradado;4;2022-11-30;5;2027-11-30;2026-07-03;90;alta
+CALL-01;Callbox;Trecho Sul;22;operando;6;2023-11-30;5;2028-11-30;2026-07-13;90;media
+CALL-02;Callbox;Trecho Sul;41;falha;9;2021-05-31;5;2026-05-31;2026-05-14;90;alta
+SAT-01;SAT;Trecho Leste;5;operando;1;2024-05-31;5;2029-05-31;2026-08-22;180;media
+SAT-02;SAT;Trecho Leste;33;falha;9;2022-05-31;5;2027-05-31;2026-01-04;180;media
+SCA-01;SCA;Trecho Oeste;18;operando;0;2025-11-30;5;2030-11-30;2026-10-31;180;baixa
+SCA-02;SCA;Trecho Oeste;36;degradado;3;2022-05-31;5;2027-05-31;2026-04-04;180;baixa
